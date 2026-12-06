@@ -72,7 +72,9 @@ if(!lng){
 		main+="* <a href=index.html?lng="+lng+"&licao=6>.jpg</a> (cerca de 400 linhas de código)<br>";
 		main+="* <a href=index.html?lng="+lng+"&licao=7>Perceptron</a> (cerca de 25 linhas de código)<br>";
 		main+="* <a href=index.html?lng="+lng+"&licao=8>Generativa</a><br>";
-		main+="* <a href=index.html?lng="+lng+"&licao=9>Próximos Passos</a></div><br><br>";
+		main+="* <a href=index.html?lng="+lng+"&licao=9>Otimizações</a><br>";
+		main+="* <a href=index.html?lng="+lng+"&licao=10>LLMs</a><br>";
+		main+="* <a href=index.html?lng="+lng+"&licao=11>Próximos Passos</a></div><br><br>";
 	}
 	else{
 		document.getElementById('main').style["padding-left"]="20px";
@@ -87,13 +89,15 @@ if(!lng){
 		if(licao=='6') main+="<h3>&nbsp;.jpg</h3><div id=conteudo>É possível gerar as imagens requeridas com programação.<br><br><a target=_blank href=https://github.com/RodrigoSchioMuniz/perceptron/blob/main/"+lng+"/geraentradas3."+extensao+">geraentradas3."+extensao+"</a></div>";
 		if(licao=='7') main+="<h3>&nbsp;Perceptron</h3><div id=conteudo>O arquivo <a target=_blank href=https://github.com/RodrigoSchioMuniz/perceptron/blob/main/"+lng+"/treina3."+extensao+">treina3."+extensao+"</a> fatia cada uma das imagens em vários pedacinhos.<br>Cada pedacinho é um número.<br><br>Esses números são tratados como entradas.<br>O perceptron procura um padrão neles.<br><br>Com o bias determinado basta um <b>if</b><br>(uma comparação numérica)<br>para determinar se na imagem está impresso um círculo.<br><br><a target=_blank href=https://github.com/RodrigoSchioMuniz/perceptron/blob/main/"+lng+"/testes2."+extensao+">testes2."+extensao+"</a></div>";
 		if(licao=='8') main+="<h3>&nbsp;Generativa</h3><div id=conteudo>Com a i.a. treinada é possivel tentar algo a mais:<br>Um ciclo de geração de bytes aleatórios sendo testados até que se enquadre nos limites definidos.</div>";
-		if(licao=='9') main+="<h3>&nbsp;Próximos Passos</h3><div id=conteudo>Não é tão simples, mas deve ser possível gerar uma inteligência artificial que diferencie símbolos ou letras em arquivos jpg</div>";
+		if(licao=='9') main+="<h3>&nbsp;Otimizações</h3><div id=conteudo>Muitas técnicas de otimização do algoritmo implementado foram 'descobertas' por programadores. Todas elas a natureza (redes neurais naturais) conhece a centenas de milhões de anos.</div>";
+		if(licao=='10') main+="<h3>&nbsp;LLMs</h3><div id=conteudo>Uma otimização específica denominada <b>backpropagation</b> possibilitou os Large Language Models.</div>";
+		if(licao=='11') main+="<h3>&nbsp;Próximos Passos</h3><div id=conteudo>Não é tão simples, mas deve ser possível gerar uma inteligência artificial que diferencie símbolos ou letras em arquivos jpg</div>";
 		main+="<br>";
 		if(licao>1)main+="<button onclick=\"location.href='index.html?lng="+lng+"&licao="+(parseInt(licao)-1)+"';\">&lt;</button>&nbsp;";
 		main+="<select onchange=\"location.href=this.value;\"><option value=index.html?lng=tinyCC&licao="+licao+""+(lng=="tinycc"?" selected":"")+">TinyCC</option>";
 		main+="<option value=index.html?lng=nodeJs&licao="+licao+""+(lng=="nodeJs"?" selected":"")+">NodeJs</option>";
 		main+="<option value=index.html?lng=python&licao="+licao+""+(lng=="python"?" selected":"")+">Python</option></select>";
-		if(licao<9)main+="&nbsp;<button onclick=\"location.href='index.html?lng="+lng+"&licao="+(parseInt(licao)+1)+"';\">></button>";
+		if(licao<11)main+="&nbsp;<button onclick=\"location.href='index.html?lng="+lng+"&licao="+(parseInt(licao)+1)+"';\">></button>";
 		main+="<span id=voltar onclick=\"location='index.html?lng="+lng+"';\">indice</span><span id=home onclick=\"location='index.html';\">home</span>";
 	}
 }
